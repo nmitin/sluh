@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hearing</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="volume">Amplification</string>
+    <string name="speech_filter">Speech Filter</string>
+    <string name="filter_strength">Filter Strength</string>
+    <string name="status_off">Off</string>
+    <string name="status_on">Active</string>
+    <string name="notification_channel">Hearing Aid</string>
+    <string name="notification_text">Sound amplification is active</string>
+    <string name="playback">Playback</string>
+    <string name="record">Record</string>
+    <string name="record_start">REC</string>
+    <string name="record_stop">STOP</string>
+    <string name="recording">Recording...</string>
+    <string name="record_saved">Saved: %s</string>
+    <string name="record_error">Recording error</string>
+    <string name="permission_required">Microphone permission is required</string>
+    <string name="error_audio_start">Failed to start audio</string>
+    <string name="enable_amplification_first">Enable amplification first</string>
+</resources>

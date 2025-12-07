@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Слух</string>
+    <string name="start">Включить</string>
+    <string name="stop">Выключить</string>
+    <string name="volume">Усиление</string>
+    <string name="speech_filter">Фильтр речи</string>
+    <string name="filter_strength">Жёсткость фильтра</string>
+    <string name="status_off">Выключено</string>
+    <string name="status_on">Работает</string>
+    <string name="notification_channel">Слуховой аппарат</string>
+    <string name="notification_text">Усиление звука активно</string>
+    <string name="playback">Воспроизведение</string>
+    <string name="record">Запись</string>
+    <string name="record_start">REC</string>
+    <string name="record_stop">СТОП</string>
+    <string name="recording">Запись...</string>
+    <string name="record_saved">Сохранено: %s</string>
+    <string name="record_error">Ошибка записи</string>
+    <string name="permission_required">Требуется разрешение на использование микрофона</string>
+    <string name="error_audio_start">Ошибка запуска аудио</string>
+    <string name="enable_amplification_first">Сначала включите усиление</string>
+</resources>
